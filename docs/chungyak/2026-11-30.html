@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-11-30 청약 브리핑</title>
+<style>:root { color-scheme: light dark;
+  --fg:#1a1a1a; --muted:#6b6b6b; --line:#e3e3e3; --card:#f6f6f7;
+  --up:#c0392b; --down:#1565c0; --flat:#6b6b6b; --warn:#b45309; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg:#e8e8e8; --muted:#9a9a9a; --line:#333; --card:#1c1c1e;
+    --up:#ff6b5a; --down:#5aa9ff; --flat:#9a9a9a; --warn:#fbbf24; }
+}
+* { box-sizing:border-box; }
+body { margin:0 auto; padding:1rem .9rem 3rem; max-width:44rem;
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  color:var(--fg); word-break:keep-all; overflow-wrap:anywhere; }
+header { display:flex; align-items:baseline; gap:.5rem; margin-bottom:.7rem; }
+h1 { font-size:1.1rem; margin:0; }
+.date { color:var(--muted); font-size:.85rem; }
+
+/* 모바일 2열 고정 */
+.grid { display:grid; grid-template-columns:repeat(2,1fr); gap:.4rem; }
+@media (min-width:34rem) { .grid { grid-template-columns:repeat(4,1fr); } }
+.cell { background:var(--card); border-radius:8px; padding:.5rem .6rem; }
+.cell .k { font-size:.72rem; color:var(--muted); letter-spacing:-.02em; }
+.cell .v { font-size:1.02rem; font-weight:700; font-variant-numeric:tabular-nums; }
+.cell .d { font-size:.8rem; font-variant-numeric:tabular-nums; color:var(--flat); }
+.cell.up .d, .cell.up .v { color:var(--up); }
+.cell.down .d, .cell.down .v { color:var(--down); }
+.sep { border:0; border-top:1px solid var(--line); margin:.5rem 0; }
+.dash { margin-bottom:.8rem; }
+.comment { font-size:.9rem; color:var(--muted); margin:0 0 1.6rem; }
+
+section { margin-bottom:1.6rem; }
+h2 { font-size:1rem; margin:0 0 .5rem; padding-bottom:.25rem; border-bottom:1px solid var(--line); }
+h3 { font-size:.95rem; margin:0 0 .3rem; }
+h4 { font-size:.88rem; margin:1rem 0 .35rem; color:var(--muted); }
+article { margin-bottom:1rem; }
+p { margin:.4rem 0; }
+ul { margin:.4rem 0; padding-left:1.15rem; }
+li { margin:.25rem 0; }
+a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+/* 넓은 표는 페이지가 아니라 표 자신이 가로 스크롤한다 */
+.tw { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:.6rem 0; }
+table { border-collapse:collapse; font-size:.82rem; min-width:100%; }
+th, td { border-bottom:1px solid var(--line); padding:.4rem .55rem; text-align:left;
+  vertical-align:top; white-space:nowrap; }
+th { background:var(--card); font-weight:600; position:sticky; top:0; }
+/* 단지명처럼 긴 값은 줄바꿈을 허용해 표가 지나치게 넓어지지 않게 한다 */
+td:nth-child(3) { white-space:normal; min-width:9rem; }
+tbody tr:nth-child(even) td { background:rgba(127,127,127,.05); }
+pre { white-space:pre-wrap; background:var(--card); padding:1rem; border-radius:6px; font-size:.85rem; }
+.warn { color:var(--warn); font-weight:600; }
+.failures { border:1px solid var(--line); border-radius:6px; padding:.8rem; }
+.failures h2 { border:0; color:var(--warn); }
+.failures li { color:var(--muted); font-size:.85rem; }
+footer { color:var(--muted); font-size:.78rem; border-top:1px solid var(--line); padding-top:.8rem; }</style>
+</head>
+<body>
+<header>
+<h1>📒 청약</h1>
+<span class="date">2026-11-30 KST</span>
+</header>
+<section class="dash">
+<div class="grid">
+<div class="cell flat">
+<div class="k">진행·예정</div>
+<div class="v">30건</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">서울</div>
+<div class="v">3건</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">마감임박</div>
+<div class="v">12건</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">무순위</div>
+<div class="v">10건</div>
+<div class="d">-</div>
+</div>
+</div>
+<hr class="sep">
+<div class="grid">
+<div class="cell flat">
+<div class="k">최고 경쟁률</div>
+<div class="v">14,094.33:1</div>
+<div class="d">-</div>
+</div>
+</div>
+</section>
+<p class="comment">통장 가입 1개월차 및 자산 6억원 프로필을 적용해 통장 미필요 무순위 및 서울 추첨 물량을 중심으로 분석했습니다.</p>
+<main>
+<section><h2>오늘 일정</h2>
+<p>2026-11-30(오늘) 마감: [아파트] 경희궁 에피트(서울), 더샵 분당하이스트 2차(경기 D-0), 판교TH212 2차(경기 D-0), 동탄 금강7차 불법행위/2차(경기 D-0), 신분평 에피트(충북 D-0), 소사 휴먼빌(경기), 고양 한신더휴(경기), 왕숙 한신더휴(경기), 더샵 천안라크원(충남)</p>
+<p>2026-12-01(D-1) 접수: [아파트 무순위] 향남역 그로브 스위첸, 한화포레나 영흥숲, 이천 서희스타힐스 SKY / [오피스텔] 더샵 퍼스트월드(서울 D-1)</p>
+<p>2026-12-02(D-2) 접수: [아파트 무순위] 청량리 롯데캐슬 하이루체(서울 D-2)</p></section>
+<section><h2>예정 일정</h2>
+<p>2026-12-01: 향남역 그로브 스위첸 / 한화포레나 영흥숲 / 더샵 퍼스트월드(오피스텔) 접수</p>
+<p>2026-12-02: 청량리 롯데캐슬 하이루체(서울 무순위) / 트리븐 가흥 접수</p>
+<p>2026-12-07: 용인반도체클러스터 동일하이빌 2단지 / 경북도청 푸르지오 / 세종스마트시티 엘 수자인 / 송도 대광로제비앙 접수</p></section>
+<section><h2>어제 스레드 후속</h2>
+<p>네, 12월 2일 진행되는 서울 동대문구 청량리 롯데캐슬 하이루체 불법행위 재공급 1세대의 모집공고 세부 조건과 잔금 계획을 우선 검증합니다.</p></section>
+<section><h2>이슈</h2>
+<article><h3>서울 아파트 청약 분석 (무순위 및 민간분양)</h3>
+<h4>① 공고 개요</h4>
+<div class="tw"><table>
+<thead><tr><th>신청일~마감일</th><th>지역</th><th>단지</th><th>주택유형</th><th>공급구분</th><th>공급세대</th><th>통장 필요</th><th>신청 가능</th><th>맞는 트랙</th><th>경쟁률</th><th>신청</th></tr></thead>
+<tbody>
+<tr><td>2026-12-02~12-02</td><td>서울</td><td>청량리 롯데캐슬 하이루체</td><td>아파트</td><td>불법행위 재공급</td><td>1</td><td>N</td><td>가능</td><td>무순위</td><td>미공개</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectRemndrLttotPblancDetailView.do?houseManageNo=2026930047&amp;pblancNo=2026930047" target="_blank" rel="noopener">신청</a></td></tr>
+<tr><td>2026-11-25~11-30</td><td>서울</td><td>경희궁 에피트</td><td>아파트</td><td>민영 (APT)</td><td>134</td><td>Y</td><td>불가</td><td>가능 시점: 2027-10</td><td>미공개</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectAPTLttotPblancDetailView.do?houseManageNo=2026000505&amp;pblancNo=2026000505" target="_blank" rel="noopener">신청</a></td></tr>
+</tbody>
+</table></div>
+<h4>② 조건 표</h4>
+<div class="tw"><table>
+<thead><tr><th>단지</th><th>대표 평형 분양가</th><th>계약금</th><th>중도금</th><th>잔금</th><th>대출·이자후불제</th><th>입주일</th><th>전매·실거주·재당첨 제한</th><th>지역우선</th><th>가점·추첨 비율</th><th>무순위 자격</th></tr></thead>
+<tbody>
+<tr><td>청량리 롯데캐슬 하이루체</td><td>공고 확인 필요</td><td>공고 확인 필요</td><td>공고 확인 필요</td><td>공고 확인 필요</td><td>공고 확인 필요</td><td>2026-12</td><td>공고 확인 필요</td><td>서울시 거주자 우선 여부 공고 확인 필요</td><td>추첨 100%</td><td>무주택세대구성원 여부 확인 필요</td></tr>
+<tr><td>경희궁 에피트</td><td>공고 확인 필요</td><td>공고 확인 필요</td><td>공고 확인 필요</td><td>공고 확인 필요</td><td>공고 확인 필요</td><td>2030-08</td><td>공고 확인 필요 (규제지역 Y)</td><td>서울시 2년 이상 계속 거주 우선</td><td>가점/추첨 비율 공고 확인 필요</td><td>해당 없음</td></tr>
+</tbody>
+</table></div>
+<h4>③ 판정 표</h4>
+<div class="tw"><table>
+<thead><tr><th>단지</th><th>구분</th><th>판정</th><th>근거</th></tr></thead>
+<tbody>
+<tr><td>청량리 롯데캐슬 하이루체</td><td>당첨 가능성</td><td>가능</td><td>통장 무관 100% 추첨제, 서울 8년 거주 조건 충족 가능성 높음</td></tr>
+<tr><td>청량리 롯데캐슬 하이루체</td><td>당첨 전략</td><td>직접 신청</td><td>1세대 재공급으로 경쟁률이 매우 높으나 통장 사용 부담 없이 신청 가능</td></tr>
+<tr><td>청량리 롯데캐슬 하이루체</td><td>자금계획</td><td>공고 확인 필요</td><td>입주일이 2026년 12월로 매우 임박하여 계약-잔금 납부 기간이 짧음 (보유 현금 6억 활용)</td></tr>
+<tr><td>청량리 롯데캐슬 하이루체</td><td>예상수익</td><td>실거래 비교 데이터 없음</td><td>청량리역 역세권 입지, 분양가 공고 확인 후 시세차익 산정 필요</td></tr>
+<tr><td>청량리 롯데캐슬 하이루체</td><td>리스크</td><td>잔금 납입 기간</td><td>2026년 12월 즉시 입주 예정이므로 짧은 기간 내 주식 현금화 및 잔금 조달 리스크 존재</td></tr>
+<tr><td>경희궁 에피트</td><td>당첨 가능성</td><td>불가</td><td>통장 가입 1개월차로 서울 1순위 자격(12개월 이상) 미달</td></tr>
+<tr><td>경희궁 에피트</td><td>당첨 전략</td><td>산정 보류</td><td>신청 자격 미달로 현 시점 접수 불가</td></tr>
+<tr><td>경희궁 에피트</td><td>자금계획</td><td>산정 보류</td><td>(신청 자격 미달)</td></tr>
+<tr><td>경희궁 에피트</td><td>예상수익</td><td>산정 보류</td><td>(신청 자격 미달)</td></tr>
+<tr><td>경희궁 에피트</td><td>리스크</td><td>자격 미달</td><td>규제지역 민영 아파트로 1순위 청약통장 보유 요건 미충족</td></tr>
+</tbody>
+</table></div>
+<h4>④ 매력도 표</h4>
+<div class="tw"><table>
+<thead><tr><th>단지</th><th>가격·안전마진</th><th>입지·미래가치</th><th>당첨 가능성</th><th>자금조달 용이성</th><th>규제·시장 리스크</th><th>총점</th></tr></thead>
+<tbody>
+<tr><td>청량리 롯데캐슬 하이루체</td><td>1.5</td><td>1.8</td><td>0.5</td><td>1.2</td><td>1.5</td><td><strong>6.5 / 10</strong></td></tr>
+<tr><td>경희궁 에피트</td><td>1.0</td><td>1.5</td><td>0.0</td><td>1.0</td><td>0.5</td><td><strong>4.0 / 10</strong> (자격 미달로 상한 4.0 제한)</td></tr>
+</tbody>
+</table></div>
+<h4>⑤ 예상투자금 표 (청량리 롯데캐슬 하이루체)</h4>
+<p>분양가 미공개 — 모집공고 확인 후 산정</p>
+<h4>⑥ 신청 전략 표 (청량리 롯데캐슬 하이루체)</h4>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>인기 평형</td><td>미공개 (1세대 공급)</td></tr>
+<tr><td>비인기 평형</td><td>경쟁률 미공개 — 타입별 비교 불가</td></tr>
+<tr><td>추천 타입</td><td>단일 공급 타입 (공고 확인 필요)</td></tr>
+<tr><td>예비당첨 전망</td><td>공고 확인 필요</td></tr>
+<tr><td>신청 트랙</td><td>무순위 / 불법행위 재공급 트랙</td></tr>
+<tr><td>부적격 방지</td><td>서울시 거주 요건 및 무주택 세대구성원 자격 유지 필수</td></tr>
+</tbody>
+</table></div></article>
+<article><h3>전국 주요 무순위/잔여 아파트 (11/30 오늘 마감)</h3>
+<h4>① 공고 개요</h4>
+<div class="tw"><table>
+<thead><tr><th>신청일~마감일</th><th>지역</th><th>단지</th><th>주택유형</th><th>공급구분</th><th>공급세대</th><th>통장 필요</th><th>신청 가능</th><th>맞는 트랙</th><th>경쟁률</th><th>신청</th></tr></thead>
+<tbody>
+<tr><td>2026-11-30~11-30</td><td>경기</td><td>더샵 분당하이스트(2차)</td><td>아파트</td><td>무순위</td><td>34</td><td>N</td><td>조건부 (거주지 요건)</td><td>무순위</td><td>미공개</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectRemndrLttotPblancDetailView.do?houseManageNo=2026910304&amp;pblancNo=2026910304" target="_blank" rel="noopener">신청</a></td></tr>
+<tr><td>2026-11-30~11-30</td><td>경기</td><td>판교TH212(2차)</td><td>아파트</td><td>무순위</td><td>1</td><td>N</td><td>조건부 (거주지 요건)</td><td>무순위</td><td>미공개</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectRemndrLttotPblancDetailView.do?houseManageNo=2026910305&amp;pblancNo=2026910305" target="_blank" rel="noopener">신청</a></td></tr>
+<tr><td>2026-11-30~11-30</td><td>경기</td><td>동탄신도시 금강펜테리움 7차 센트럴파크(2차)</td><td>아파트</td><td>무순위</td><td>4</td><td>N</td><td>조건부 (거주지 요건)</td><td>무순위</td><td>미공개</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectRemndrLttotPblancDetailView.do?houseManageNo=2026910303&amp;pblancNo=2026910303" target="_blank" rel="noopener">신청</a></td></tr>
+<tr><td>2026-11-30~11-30</td><td>충북</td><td>신분평 에피트 더웨이시티</td><td>아파트</td><td>무순위</td><td>395</td><td>N</td><td>가능</td><td>무순위</td><td>미공개</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectRemndrLttotPblancDetailView.do?houseManageNo=2026910294&amp;pblancNo=2026910294" target="_blank" rel="noopener">신청</a></td></tr>
+</tbody>
+</table></div>
+<h4>② 판정 표</h4>
+<div class="tw"><table>
+<thead><tr><th>단지</th><th>구분</th><th>판정</th><th>근거</th></tr></thead>
+<tbody>
+<tr><td>더샵 분당하이스트(2차)</td><td>당첨 가능성</td><td>가능/낮음</td><td>무순위 청약으로 통장 불필요하나 분당구/성남시 거주 제한 여부 모집공고 확인 필요</td></tr>
+<tr><td>판교TH212(2차)</td><td>당첨 가능성</td><td>가능/낮음</td><td>1세대 무순위 추첨, 성남시 거주 조건 여부 확인 필요</td></tr>
+<tr><td>동탄 금강7차(2차)</td><td>당첨 가능성</td><td>가능/낮음</td><td>화성시 거주 제한 요건 대조 필요</td></tr>
+<tr><td>신분평 에피트</td><td>당첨 가능성</td><td>가능</td><td>전국 청약 가능 시 거주지 상관없이 접수 가능 하나 충북 지역 실거주 편의성 낮음</td></tr>
+</tbody>
+</table></div>
+<h4>③ 매력도 표</h4>
+<div class="tw"><table>
+<thead><tr><th>단지</th><th>가격·안전마진</th><th>입지·미래가치</th><th>당첨 가능성</th><th>자금조달 용이성</th><th>규제·시장 리스크</th><th>총점</th></tr></thead>
+<tbody>
+<tr><td>더샵 분당하이스트(2차)</td><td>1.2</td><td>1.5</td><td>0.8</td><td>1.2</td><td>1.0</td><td><strong>5.7 / 10</strong></td></tr>
+<tr><td>판교TH212(2차)</td><td>1.0</td><td>1.4</td><td>0.5</td><td>1.0</td><td>1.0</td><td><strong>4.9 / 10</strong></td></tr>
+<tr><td>신분평 에피트 더웨이시티</td><td>0.5</td><td>0.5</td><td>1.5</td><td>1.5</td><td>0.5</td><td><strong>4.5 / 10</strong></td></tr>
+</tbody>
+</table></div></article>
+<article><h3>서울 오피스텔 공급 일정 (아파트 외 주택유형)</h3>
+<h4>① 공고 개요</h4>
+<div class="tw"><table>
+<thead><tr><th>신청일~마감일</th><th>지역</th><th>단지</th><th>주택유형</th><th>공급구분</th><th>공급세대</th><th>통장 필요</th><th>신청 가능</th><th>맞는 트랙</th><th>경쟁률</th><th>신청</th></tr></thead>
+<tbody>
+<tr><td>2026-12-01~12-01</td><td>서울</td><td>더샵 퍼스트월드</td><td>오피스텔</td><td>도시형/오피스텔</td><td>308</td><td>N</td><td>가능</td><td>일반</td><td>미공개</td><td><a href="https://www.applyhome.co.kr/ap/apo/selectUrbtyOfctlPblancDetailView.do?houseManageNo=2026950099&amp;pblancNo=2026950099" target="_blank" rel="noopener">신청</a></td></tr>
+</tbody>
+</table></div>
+<h4>② 판정 표</h4>
+<div class="tw"><table>
+<thead><tr><th>구분</th><th>판정</th><th>근거</th></tr></thead>
+<tbody>
+<tr><td>당첨 가능성</td><td>가능</td><td>오피스텔 청약으로 청약통장 및 가점 무관, 만 19세 이상 누구나 신청 가능</td></tr>
+<tr><td>당첨 전략</td><td>비추천</td><td>아파트 우선 매수/청약 권장 프로필. 오피스텔은 취득세 및 주택수 산정 규칙이 아파트와 다름</td></tr>
+<tr><td>자금계획</td><td>공고 확인 필요</td><td>분양가 미공개 (수집데이터 기준)</td></tr>
+<tr><td>예상수익</td><td>실거래 비교 데이터 없음</td><td>모집공고 분양가 확인 필요</td></tr>
+<tr><td>리스크</td><td>아파트와 자격 차이</td><td>오피스텔은 청약통장 미사용이나 아파트 청약 대비 자산 가치 상승폭 제한 위험 존재</td></tr>
+</tbody>
+</table></div>
+<h4>③ 매력도 표</h4>
+<div class="tw"><table>
+<thead><tr><th>단지</th><th>가격·안전마진</th><th>입지·미래가치</th><th>당첨 가능성</th><th>자금조달 용이성</th><th>규제·시장 리스크</th><th>총점</th></tr></thead>
+<tbody>
+<tr><td>더샵 퍼스트월드 (오피스텔)</td><td>0.8</td><td>1.0</td><td>1.5</td><td>1.0</td><td>0.5</td><td><strong>4.8 / 10</strong></td></tr>
+</tbody>
+</table></div></article>
+<article><h3>청약홈 무순위/잔여세대 최근 경쟁률 인기순위</h3>
+<div class="tw"><table>
+<thead><tr><th>순위</th><th>단지</th><th>지역</th><th>타입</th><th>공급세대</th><th>접수건수</th><th>경쟁률</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>철산자이 더 헤리티지</td><td>경기</td><td>059.9626</td><td>3</td><td>42,283</td><td>14,094.33 : 1</td></tr>
+<tr><td>2</td><td>철산자이 더 헤리티지</td><td>경기</td><td>059.9353</td><td>1</td><td>12,343</td><td>12,343.00 : 1</td></tr>
+<tr><td>3</td><td>캐슬앤파밀리에 디아트(수루배1단지)</td><td>세종</td><td>096.7880</td><td>1</td><td>11,292</td><td>11,292.00 : 1</td></tr>
+<tr><td>4</td><td>캐슬앤파밀리에 디아트(수루배2단지)</td><td>세종</td><td>059.2240</td><td>1</td><td>5,667</td><td>5,667.00 : 1</td></tr>
+<tr><td>5</td><td>인천 검단신도시 AB20-2블록 중흥S-클래스</td><td>인천</td><td>084.8058B</td><td>1</td><td>2,870</td><td>2,870.00 : 1</td></tr>
+<tr><td>6</td><td>안양자이 더 포레스트</td><td>경기</td><td>059.9871A</td><td>1</td><td>2,565</td><td>2,565.00 : 1</td></tr>
+<tr><td>7</td><td>파주 운정신도시 우미 린 더 센텀</td><td>경기</td><td>084.9891A</td><td>1</td><td>2,564</td><td>2,564.00 : 1</td></tr>
+<tr><td>8</td><td>파주 운정신도시 우미 린 더 센텀</td><td>경기</td><td>084.9867B</td><td>1</td><td>2,417</td><td>2,417.00 : 1</td></tr>
+<tr><td>9</td><td>더샵 청주그리니티(2차)</td><td>충북</td><td>099.8624A</td><td>1</td><td>2,370</td><td>2,370.00 : 1</td></tr>
+<tr><td>10</td><td>동탄신도시 금강펜테리움 6차(3차)</td><td>경기</td><td>100.8334A</td><td>3</td><td>5,999</td><td>1,999.67 : 1</td></tr>
+</tbody>
+</table></div></article></section>
+<section><h2>내일로 넘기는 질문</h2>
+<p>12월 2일 접수하는 서울 100% 추첨제 무순위 '청량리 롯데캐슬 하이루체'의 모집공고 상세 조건과 자금 준비 서류를 미리 확인하시겠습니까?</p></section>
+
+</main>
+<footer>생성 2026-11-30T09:20:23.447Z · 자동 생성된 요약이며 투자 권유가 아닙니다.</footer>
+</body>
+</html>
