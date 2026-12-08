@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-08 청약 브리핑</title>
+<style>:root { color-scheme: light dark;
+  --fg:#1a1a1a; --muted:#6b6b6b; --line:#e3e3e3; --card:#f6f6f7;
+  --up:#c0392b; --down:#1565c0; --flat:#6b6b6b; --warn:#b45309; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg:#e8e8e8; --muted:#9a9a9a; --line:#333; --card:#1c1c1e;
+    --up:#ff6b5a; --down:#5aa9ff; --flat:#9a9a9a; --warn:#fbbf24; }
+}
+* { box-sizing:border-box; }
+body { margin:0 auto; padding:1rem .9rem 3rem; max-width:44rem;
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  color:var(--fg); word-break:keep-all; overflow-wrap:anywhere; }
+header { display:flex; align-items:baseline; gap:.5rem; margin-bottom:.7rem; }
+h1 { font-size:1.1rem; margin:0; }
+.date { color:var(--muted); font-size:.85rem; }
+
+/* 모바일 2열 고정 */
+.grid { display:grid; grid-template-columns:repeat(2,1fr); gap:.4rem; }
+@media (min-width:34rem) { .grid { grid-template-columns:repeat(4,1fr); } }
+.cell { background:var(--card); border-radius:8px; padding:.5rem .6rem; }
+.cell .k { font-size:.72rem; color:var(--muted); letter-spacing:-.02em; }
+.cell .v { font-size:1.02rem; font-weight:700; font-variant-numeric:tabular-nums; }
+.cell .d { font-size:.8rem; font-variant-numeric:tabular-nums; color:var(--flat); }
+.cell.up .d, .cell.up .v { color:var(--up); }
+.cell.down .d, .cell.down .v { color:var(--down); }
+.sep { border:0; border-top:1px solid var(--line); margin:.5rem 0; }
+.dash { margin-bottom:.8rem; }
+.comment { font-size:.9rem; color:var(--muted); margin:0 0 1.6rem; }
+
+section { margin-bottom:1.6rem; }
+h2 { font-size:1rem; margin:0 0 .5rem; padding-bottom:.25rem; border-bottom:1px solid var(--line); }
+h3 { font-size:.95rem; margin:0 0 .3rem; }
+h4 { font-size:.88rem; margin:1rem 0 .35rem; color:var(--muted); }
+article { margin-bottom:1rem; }
+p { margin:.4rem 0; }
+ul { margin:.4rem 0; padding-left:1.15rem; }
+li { margin:.25rem 0; }
+a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+/* 넓은 표는 페이지가 아니라 표 자신이 가로 스크롤한다 */
+.tw { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:.6rem 0; }
+table { border-collapse:collapse; font-size:.82rem; min-width:100%; }
+th, td { border-bottom:1px solid var(--line); padding:.4rem .55rem; text-align:left;
+  vertical-align:top; white-space:nowrap; }
+th { background:var(--card); font-weight:600; position:sticky; top:0; }
+/* 단지명처럼 긴 값은 줄바꿈을 허용해 표가 지나치게 넓어지지 않게 한다 */
+td:nth-child(3) { white-space:normal; min-width:9rem; }
+tbody tr:nth-child(even) td { background:rgba(127,127,127,.05); }
+pre { white-space:pre-wrap; background:var(--card); padding:1rem; border-radius:6px; font-size:.85rem; }
+.warn { color:var(--warn); font-weight:600; }
+.failures { border:1px solid var(--line); border-radius:6px; padding:.8rem; }
+.failures h2 { border:0; color:var(--warn); }
+.failures li { color:var(--muted); font-size:.85rem; }
+footer { color:var(--muted); font-size:.78rem; border-top:1px solid var(--line); padding-top:.8rem; }</style>
+</head>
+<body>
+<header>
+<h1>📒 청약</h1>
+<span class="date">2026-12-08 KST</span>
+</header>
+<section class="dash">
+<div class="grid">
+<div class="cell flat">
+<div class="k">진행·예정</div>
+<div class="v">22건</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">서울</div>
+<div class="v">2건</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">마감임박</div>
+<div class="v">14건</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">무순위</div>
+<div class="v">3건</div>
+<div class="d">-</div>
+</div>
+</div>
+<hr class="sep">
+<div class="grid">
+<div class="cell flat">
+<div class="k">최고 경쟁률</div>
+<div class="v">14,094.33:1</div>
+<div class="d">-</div>
+</div>
+</div>
+</section>
+<p class="comment">청약통장 가입 1개월차이므로 통장이 필요 없는 무순위 잔여세대 및 오피스텔 위주로 즉시 신청 가능 여부를 점검해야 합니다.</p>
+<main>
+<section><h2>오늘 일정</h2>
+<p>오늘 마감(D-Day): 화성 향남 롯데캐슬 시그니처(무순위), 호반써밋 에디션 위례(오피스텔) / D-1 마감: 계양신도시 카이브 유보라 AC3/AC4BL(무순위), 경북도청 푸르지오 퍼스티온 등 / D-7 접수: 서초 롯데캐슬 아트팰리스, 용인 양지 서희스타힐스 하이뷰</p></section>
+<section><h2>예정 일정</h2>
+<p>2026-12-09: 계양신도시 카이브 유보라(AC3/AC4BL) 무순위 접수</p>
+<p>2026-12-09: 왕십리역 어반홈스 A동 오피스텔 접수 시작</p>
+<p>2026-12-14: 서초 롯데캐슬 아트팰리스 민영분양 접수 시작</p>
+<p>2026-12-15: 의정부법조타운 S1/S3블록 공공분양 접수 시작</p></section>
+<section><h2>어제 스레드 후속</h2>
+<p>전일(2026-12-07) 문의 관련: 통장 가입 1개월차에는 통장 순위 요건 제한이 없는 무순위 추첨 및 오피스텔 청약 트랙을 최우선 활용하는 것이 유리합니다.</p></section>
+<section><h2>이슈</h2>
+<article><h3>서울 지역 공고 분석 (아파트 및 오피스텔)</h3>
+<h4>서울 아파트 공고 개요</h4>
+<div class="tw"><table>
+<thead><tr><th>신청일~마감일</th><th>지역</th><th>단지</th><th>주택유형</th><th>공급구분</th><th>공급세대</th><th>통장 필요</th><th>신청 가능</th><th>맞는 트랙</th><th>경쟁률</th><th>신청</th></tr></thead>
+<tbody>
+<tr><td>2026-12-14~12-17</td><td>서울</td><td>서초 롯데캐슬 아트팰리스</td><td>아파트</td><td>민영</td><td>146</td><td>필요</td><td>불가 (가능 시점: 2027-11)</td><td>추첨제 (향후)</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectAPTLttotPblancDetailView.do?houseManageNo=2026000547&amp;pblancNo=2026000547" target="_blank" rel="noopener">신청</a></td></tr>
+</tbody>
+</table></div>
+<h4>서초 롯데캐슬 아트팰리스 상세 조건</h4>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>분양가 / 계약금 / 중도금 / 잔금</td><td>공고 확인 필요</td></tr>
+<tr><td>대출·이자후불제 / 입주일</td><td>대출 공고 확인 필요 / 2027년 02월</td></tr>
+<tr><td>전매·실거주·재당첨 제한</td><td>공고 확인 필요</td></tr>
+<tr><td>지역우선 / 가점·추첨 비율</td><td>서울특별시 거주자 우선 / 공고 확인 필요</td></tr>
+</tbody>
+</table></div>
+<h4>서초 롯데캐슬 아트팰리스 사용자 판정</h4>
+<div class="tw"><table>
+<thead><tr><th>구분</th><th>판정</th><th>근거</th></tr></thead>
+<tbody>
+<tr><td>당첨 가능성</td><td>불가</td><td>통장 가입 1개월차로 수도권 1순위 요건 미달 (가능 시점: 2027-11)</td></tr>
+<tr><td>당첨 전략</td><td>산정 보류 (신청 자격 미달)</td><td>청약통장 보유기간 부족으로 현 시점 신청 불가</td></tr>
+<tr><td>자금계획</td><td>산정 보류 (신청 자격 미달)</td><td>신청 자격 미달</td></tr>
+<tr><td>예상수익</td><td>산정 보류 (신청 자격 미달)</td><td>실거래 비교 데이터 없음</td></tr>
+<tr><td>리스크</td><td>자격 미달 리스크</td><td>통장 요건 미달에 따른 부적격 위험</td></tr>
+</tbody>
+</table></div>
+<h4>매력도 평가</h4>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>배점</th><th>점수</th></tr></thead>
+<tbody>
+<tr><td>가격·안전마진</td><td>2</td><td>1.0</td></tr>
+<tr><td>입지·미래가치</td><td>2</td><td>1.8</td></tr>
+<tr><td>사용자 기준 당첨 가능성</td><td>2</td><td>0.0</td></tr>
+<tr><td>자금조달 용이성</td><td>2</td><td>1.0</td></tr>
+<tr><td>규제·시장 리스크</td><td>2</td><td>0.2</td></tr>
+<tr><td><strong>총점</strong></td><td><strong>10</strong></td><td><strong>4.0</strong></td></tr>
+</tbody>
+</table></div>
+<p>(통장 순위 미달로 총점 상한 4.0점 제한)</p>
+<p>---</p>
+<h4>서울 오피스텔 공고 개요</h4>
+<div class="tw"><table>
+<thead><tr><th>신청일~마감일</th><th>지역</th><th>단지</th><th>주택유형</th><th>공급구분</th><th>공급세대</th><th>통장 필요</th><th>신청 가능</th><th>맞는 트랙</th><th>경쟁률</th><th>신청</th></tr></thead>
+<tbody>
+<tr><td>2026-12-09~12-15</td><td>서울</td><td>왕십리역 어반홈스 A동</td><td>오피스텔</td><td>도시형/오피스텔</td><td>17</td><td>불필요</td><td>가능</td><td>일반 청약</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apo/selectUrbtyOfctlPblancDetailView.do?houseManageNo=2026950102&amp;pblancNo=2026950102" target="_blank" rel="noopener">신청</a></td></tr>
+</tbody>
+</table></div>
+<h4>왕십리역 어반홈스 A동 조건 및 판정</h4>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>분양가 / 입주일</td><td>공고 확인 필요 / 2026년 12월</td></tr>
+<tr><td>당첨 가능성 / 전략</td><td>가능 / 청약통장 없이 신청 가능하며 현금 자산 6억원 활용 가능</td></tr>
+<tr><td>매력도 총점</td><td>4.5 / 10.0 (오피스텔 상품성 및 실거주 목적 대조 필요)</td></tr>
+</tbody>
+</table></div></article>
+<article><h3>오늘 마감 무순위 및 주요 무순위/잔여 공고</h3>
+<h4>무순위/잔여세대 공고 개요</h4>
+<div class="tw"><table>
+<thead><tr><th>신청일~마감일</th><th>지역</th><th>단지</th><th>주택유형</th><th>공급구분</th><th>공급세대</th><th>통장 필요</th><th>신청 가능</th><th>맞는 트랙</th><th>경쟁률</th><th>신청</th></tr></thead>
+<tbody>
+<tr><td>2026-12-08~12-08</td><td>경기</td><td>화성 향남 롯데캐슬 시그니처</td><td>아파트</td><td>무순위</td><td>37</td><td>불필요</td><td>가능</td><td>무순위 추첨</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectRemndrLttotPblancDetailView.do?houseManageNo=2026910308&amp;pblancNo=2026910308" target="_blank" rel="noopener">신청</a></td></tr>
+<tr><td>2026-12-09~12-09</td><td>인천</td><td>계양신도시 카이브 유보라(AC3BL)</td><td>아파트</td><td>무순위</td><td>190</td><td>불필요</td><td>가능</td><td>무순위 추첨</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectRemndrLttotPblancDetailView.do?houseManageNo=2026910310&amp;pblancNo=2026910310" target="_blank" rel="noopener">신청</a></td></tr>
+<tr><td>2026-12-09~12-09</td><td>인천</td><td>계양신도시 카이브 유보라(AC4BL)</td><td>아파트</td><td>무순위</td><td>176</td><td>불필요</td><td>가능</td><td>무순위 추첨</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectRemndrLttotPblancDetailView.do?houseManageNo=2026910309&amp;pblancNo=2026910309" target="_blank" rel="noopener">신청</a></td></tr>
+</tbody>
+</table></div>
+<h4>화성 향남 롯데캐슬 시그니처 조건 및 판정</h4>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>대표 평형 분양가 / 입주일</td><td>공고 확인 필요 / 2029년 12월</td></tr>
+<tr><td>무순위 자격</td><td>청약통장 불필요, 무주택 요건 등 공고 확인 필요</td></tr>
+<tr><td>당첨 가능성</td><td>가능 (추첨제 방식)</td></tr>
+<tr><td>자금계획 / 예상수익</td><td>분양가 미공개 — 모집공고 확인 후 산정 / 실거래 비교 데이터 없음</td></tr>
+<tr><td>리스크</td><td>주식 현금화 시점 리스크, 경기 지역 거주자 제한 여부 공고 확인 필요</td></tr>
+</tbody>
+</table></div>
+<p>| 매력도 총점 | 4.8 / 10.0 (분양가 미공개로 총점 보정)</p></article>
+<article><h3>주요 무순위 경쟁률 인기 순위</h3>
+<div class="tw"><table>
+<thead><tr><th>순위</th><th>단지</th><th>지역</th><th>타입</th><th>공급세대</th><th>신청자수</th><th>경쟁률</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>철산자이 더 헤리티지</td><td>경기</td><td>059.9626</td><td>3</td><td>42,283</td><td>14,094.33:1</td></tr>
+<tr><td>2</td><td>철산자이 더 헤리티지</td><td>경기</td><td>059.9353</td><td>1</td><td>12,343</td><td>12,343.00:1</td></tr>
+<tr><td>3</td><td>캐슬앤파밀리에 디아트(4-1생활권 P1구역 M1블록)</td><td>세종</td><td>096.7880</td><td>1</td><td>11,292</td><td>11,292.00:1</td></tr>
+<tr><td>4</td><td>캐슬앤파밀리에 디아트(4-1생활권 P1구역 L2블록)</td><td>세종</td><td>059.2240</td><td>1</td><td>5,667</td><td>5,667.00:1</td></tr>
+<tr><td>5</td><td>인천 검단신도시 AB20-2블록 중흥S-클래스 에듀파크</td><td>인천</td><td>084.8058B</td><td>1</td><td>2,870</td><td>2,870.00:1</td></tr>
+</tbody>
+</table></div></article></section>
+<section><h2>내일로 넘기는 질문</h2>
+<p>통장 1개월차에는 오늘 마감되는 '화성 향남 롯데캐슬 시그니처' 무순위 공고의 세부 자격 요건을 확인한 후 즉시 신청을 검토하는 것이 가장 유리합니다.</p>
+<p>본 분석은 정보 제공이며 수익이나 대출 승인을 보장하지 않습니다.</p></section>
+
+</main>
+<footer>생성 2026-12-08T11:32:53.934Z · 자동 생성된 요약이며 투자 권유가 아닙니다.</footer>
+</body>
+</html>
