@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-13 부동산 브리핑</title>
+<style>:root { color-scheme: light dark;
+  --fg:#1a1a1a; --muted:#6b6b6b; --line:#e3e3e3; --card:#f6f6f7;
+  --up:#c0392b; --down:#1565c0; --flat:#6b6b6b; --warn:#b45309; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg:#e8e8e8; --muted:#9a9a9a; --line:#333; --card:#1c1c1e;
+    --up:#ff6b5a; --down:#5aa9ff; --flat:#9a9a9a; --warn:#fbbf24; }
+}
+* { box-sizing:border-box; }
+body { margin:0 auto; padding:1rem .9rem 3rem; max-width:44rem;
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  color:var(--fg); word-break:keep-all; overflow-wrap:anywhere; }
+header { display:flex; align-items:baseline; gap:.5rem; margin-bottom:.7rem; }
+h1 { font-size:1.1rem; margin:0; }
+.date { color:var(--muted); font-size:.85rem; }
+
+/* 모바일 2열 고정 */
+.grid { display:grid; grid-template-columns:repeat(2,1fr); gap:.4rem; }
+@media (min-width:34rem) { .grid { grid-template-columns:repeat(4,1fr); } }
+.cell { background:var(--card); border-radius:8px; padding:.5rem .6rem; }
+.cell .k { font-size:.72rem; color:var(--muted); letter-spacing:-.02em; }
+.cell .v { font-size:1.02rem; font-weight:700; font-variant-numeric:tabular-nums; }
+.cell .d { font-size:.8rem; font-variant-numeric:tabular-nums; color:var(--flat); }
+.cell.up .d, .cell.up .v { color:var(--up); }
+.cell.down .d, .cell.down .v { color:var(--down); }
+.sep { border:0; border-top:1px solid var(--line); margin:.5rem 0; }
+.dash { margin-bottom:.8rem; }
+.comment { font-size:.9rem; color:var(--muted); margin:0 0 1.6rem; }
+
+section { margin-bottom:1.6rem; }
+h2 { font-size:1rem; margin:0 0 .5rem; padding-bottom:.25rem; border-bottom:1px solid var(--line); }
+h3 { font-size:.95rem; margin:0 0 .3rem; }
+h4 { font-size:.88rem; margin:1rem 0 .35rem; color:var(--muted); }
+article { margin-bottom:1rem; }
+p { margin:.4rem 0; }
+ul { margin:.4rem 0; padding-left:1.15rem; }
+li { margin:.25rem 0; }
+a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+/* 넓은 표는 페이지가 아니라 표 자신이 가로 스크롤한다 */
+.tw { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:.6rem 0; }
+table { border-collapse:collapse; font-size:.82rem; min-width:100%; }
+th, td { border-bottom:1px solid var(--line); padding:.4rem .55rem; text-align:left;
+  vertical-align:top; white-space:nowrap; }
+th { background:var(--card); font-weight:600; position:sticky; top:0; }
+/* 단지명처럼 긴 값은 줄바꿈을 허용해 표가 지나치게 넓어지지 않게 한다 */
+td:nth-child(3) { white-space:normal; min-width:9rem; }
+tbody tr:nth-child(even) td { background:rgba(127,127,127,.05); }
+pre { white-space:pre-wrap; background:var(--card); padding:1rem; border-radius:6px; font-size:.85rem; }
+.warn { color:var(--warn); font-weight:600; }
+.failures { border:1px solid var(--line); border-radius:6px; padding:.8rem; }
+.failures h2 { border:0; color:var(--warn); }
+.failures li { color:var(--muted); font-size:.85rem; }
+footer { color:var(--muted); font-size:.78rem; border-top:1px solid var(--line); padding-top:.8rem; }</style>
+</head>
+<body>
+<header>
+<h1>🏠 부동산</h1>
+<span class="date">2026-12-13 KST</span>
+</header>
+<section class="dash">
+<div class="grid">
+<div class="cell down">
+<div class="k">매매 서울</div>
+<div class="v">−0.05%</div>
+<div class="d">-</div>
+</div>
+<div class="cell up">
+<div class="k">매매 수도권</div>
+<div class="v">+0.04%</div>
+<div class="d">-</div>
+</div>
+<div class="cell down">
+<div class="k">매매 지방</div>
+<div class="v">−0.01%</div>
+<div class="d">-</div>
+</div>
+<div class="cell up">
+<div class="k">전세 서울</div>
+<div class="v">+0.10%</div>
+<div class="d">-</div>
+</div>
+</div>
+<hr class="sep">
+<div class="grid">
+<div class="cell flat">
+<div class="k">공급물량</div>
+<div class="v">12,021호</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">입주물량</div>
+<div class="v">15,074호</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">미분양</div>
+<div class="v">13,001호</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">경매 낙찰가율</div>
+<div class="v">-</div>
+<div class="d">-</div>
+</div>
+</div>
+</section>
+<p class="comment">2026년 12월 7일(6일 전) 한국부동산원 주간 조사 기준 수치다.</p>
+<main>
+<section><h2>오늘 일정</h2>
+<p>2026-12-14: 서초 롯데캐슬 아트팰리스, 용인반도체클러스터 라온프라이빗 파크원, 용인 양지 서희스타힐스 하이뷰, 의왕역 한신더휴 청약 접수 개시.</p></section>
+<section><h2>예정 일정</h2>
+<p>2026-12-14~12-17 서초 롯데캐슬 아트팰리스 청약 접수 / 2026-12-15~12-18 의정부법조타운지구 S1·S3블록 공공분양 청약 접수 / 2026-12-21~2027-01-05 시흥거모지구 A-10블록 본청약 접수</p></section>
+<section><h2>어제 스레드 후속</h2>
+<p>수도권에 90% 이상 집중된 이번 주 청약 결과가 얼어붙은 매매 심리를 되살리는 마중물이 될 수 있을까? 질문은 아직 미해소다. 오늘부터 주요 단지 접수가 시작되므로 실제 청약 경쟁률 수치를 확인해야 판정할 수 있다.</p></section>
+<section><h2>이슈</h2>
+<article><h3>정부, 불법 투기 전담기구 설치 및 연내 단기 공급 대책 추진</h3>
+<p>이재명 대통령은 불법 투기 적발 시 이익 이상을 환수하는 전담기구를 만들고, 집값 변동과 관계없이 주택 공급 정책을 지속하겠다고 밝혔다. 서울 주요 지역 종합부동산세는 내년부터 줄어들 것으로 전망했다. 국토교통부 역시 전월세 불안을 감안해 단기 주택 공급을 지속하고 연내 추가 대책을 발표하겠다고 설명했다. [커뮤니티] '불법 투기 엄단과 지속적인 공급 추진이 시장을 안정시킬 것'이라는 기대와 '세제 조정이나 단기 대책만으로는 당장의 전세 매물 가뭄을 해결하기 어렵다'는 우려가 나란히 나온다.</p></article>
+<article><h3>서울 매매 약보합·전세 상승 지속 흐름</h3>
+<p>12월 7일 기준 주간 조사에서 서울 매매 변동률은 -0.05%, 전세 변동률은 0.10%를 기록했다. 대출 문턱이 높아지며 매수세는 주춤하지만 입주 물량 감소와 전세자금대출 금리 상승 속에 전세 매물 부족 현상은 계속되는 모양새다.</p></article>
+<article><h3>12월 셋째 주 전국 1,821가구 청약… 수도권 집중</h3>
+<p>이번 주 전국 8개 단지에서 총 1,821가구가 청약 접수를 받는다. 서울 서초 롯데캐슬 아트팰리스(146가구), 경기도 용인반도체클러스터 라온프라이빗 파크원(564가구) 등 전체 물량의 90% 이상이 수도권에 집중됐다.</p></article></section>
+<section><h2>내일로 넘기는 질문</h2>
+<p>연내 발표될 전월세 추가 대책이 대출 규제와 매물 부족으로 눌린 전세 시장의 불균형을 해소할 수 있을까?</p></section>
+
+</main>
+<footer>생성 2026-12-13T09:59:10.519Z · 자동 생성된 요약이며 투자 권유가 아닙니다.</footer>
+</body>
+</html>
