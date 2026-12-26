@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-26 청약 브리핑</title>
+<style>:root { color-scheme: light dark;
+  --fg:#1a1a1a; --muted:#6b6b6b; --line:#e3e3e3; --card:#f6f6f7;
+  --up:#c0392b; --down:#1565c0; --flat:#6b6b6b; --warn:#b45309; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg:#e8e8e8; --muted:#9a9a9a; --line:#333; --card:#1c1c1e;
+    --up:#ff6b5a; --down:#5aa9ff; --flat:#9a9a9a; --warn:#fbbf24; }
+}
+* { box-sizing:border-box; }
+body { margin:0 auto; padding:1rem .9rem 3rem; max-width:44rem;
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  color:var(--fg); word-break:keep-all; overflow-wrap:anywhere; }
+header { display:flex; align-items:baseline; gap:.5rem; margin-bottom:.7rem; }
+h1 { font-size:1.1rem; margin:0; }
+.date { color:var(--muted); font-size:.85rem; }
+
+/* 모바일 2열 고정 */
+.grid { display:grid; grid-template-columns:repeat(2,1fr); gap:.4rem; }
+@media (min-width:34rem) { .grid { grid-template-columns:repeat(4,1fr); } }
+.cell { background:var(--card); border-radius:8px; padding:.5rem .6rem; }
+.cell .k { font-size:.72rem; color:var(--muted); letter-spacing:-.02em; }
+.cell .v { font-size:1.02rem; font-weight:700; font-variant-numeric:tabular-nums; }
+.cell .d { font-size:.8rem; font-variant-numeric:tabular-nums; color:var(--flat); }
+.cell.up .d, .cell.up .v { color:var(--up); }
+.cell.down .d, .cell.down .v { color:var(--down); }
+.sep { border:0; border-top:1px solid var(--line); margin:.5rem 0; }
+.dash { margin-bottom:.8rem; }
+.comment { font-size:.9rem; color:var(--muted); margin:0 0 1.6rem; }
+
+section { margin-bottom:1.6rem; }
+h2 { font-size:1rem; margin:0 0 .5rem; padding-bottom:.25rem; border-bottom:1px solid var(--line); }
+h3 { font-size:.95rem; margin:0 0 .3rem; }
+h4 { font-size:.88rem; margin:1rem 0 .35rem; color:var(--muted); }
+article { margin-bottom:1rem; }
+p { margin:.4rem 0; }
+ul { margin:.4rem 0; padding-left:1.15rem; }
+li { margin:.25rem 0; }
+a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+/* 넓은 표는 페이지가 아니라 표 자신이 가로 스크롤한다 */
+.tw { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:.6rem 0; }
+table { border-collapse:collapse; font-size:.82rem; min-width:100%; }
+th, td { border-bottom:1px solid var(--line); padding:.4rem .55rem; text-align:left;
+  vertical-align:top; white-space:nowrap; }
+th { background:var(--card); font-weight:600; position:sticky; top:0; }
+/* 단지명처럼 긴 값은 줄바꿈을 허용해 표가 지나치게 넓어지지 않게 한다 */
+td:nth-child(3) { white-space:normal; min-width:9rem; }
+tbody tr:nth-child(even) td { background:rgba(127,127,127,.05); }
+pre { white-space:pre-wrap; background:var(--card); padding:1rem; border-radius:6px; font-size:.85rem; }
+.warn { color:var(--warn); font-weight:600; }
+.failures { border:1px solid var(--line); border-radius:6px; padding:.8rem; }
+.failures h2 { border:0; color:var(--warn); }
+.failures li { color:var(--muted); font-size:.85rem; }
+footer { color:var(--muted); font-size:.78rem; border-top:1px solid var(--line); padding-top:.8rem; }</style>
+</head>
+<body>
+<header>
+<h1>📒 청약</h1>
+<span class="date">2026-12-26 KST</span>
+</header>
+<section class="dash">
+<div class="grid">
+<div class="cell flat">
+<div class="k">진행·예정</div>
+<div class="v">21건</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">서울</div>
+<div class="v">7건</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">마감임박</div>
+<div class="v">0건</div>
+<div class="d">-</div>
+</div>
+<div class="cell flat">
+<div class="k">무순위</div>
+<div class="v">6건</div>
+<div class="d">-</div>
+</div>
+</div>
+<hr class="sep">
+<div class="grid">
+<div class="cell flat">
+<div class="k">최고 경쟁률</div>
+<div class="v">14,094.33:1</div>
+<div class="d">-</div>
+</div>
+</div>
+</section>
+<p class="comment">통장 가입 1개월차인 사용자는 통장 미사용 '서울 무순위' 트랙에 집중하는 것이 유리합니다.</p>
+<main>
+<section><h2>오늘 일정</h2>
+<p>2026-12-26 KST 기준 오늘 접수/발표 일정 없음. D-2: 해링턴 플레이스 문래 무순위(12/28 접수). D-4: 동작 보라매역 프리센트(12/30 접수).</p></section>
+<section><h2>예정 일정</h2>
+<p>2026-12-28: 해링턴 플레이스 문래 무순위 접수</p>
+<p>2026-12-28: 수원당수 B-3, 영종에테르자이르네 등 접수 시작</p>
+<p>2026-12-29: 동작 보라매역 프리센트 특별공급 접수</p>
+<p>2026-12-30: 동작 보라매역 프리센트 일반재공급 접수</p>
+<p>2026-12-31: 장안 솔렌시아 아파트 접수 시작</p>
+<p>2027-01-04: 디에이치 반포124, 영등포자이 디그니티 특별공급 접수 시작</p></section>
+<section><h2>어제 스레드 후속</h2>
+<p>네, '해링턴 플레이스 문래'의 공식 모집공고 원문 링크는 <a href="https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&amp;pblancNo=2026910327" target="_blank" rel="noopener">모집공고 확인</a> 입니다.</p></section>
+<section><h2>이슈</h2>
+<article><h3>서울 무순위/잔여: 해링턴 플레이스 문래</h3>
+<p>본 단지는 청약통장 보유 기간과 무관하게 신청할 수 있는 서울 지역 무순위 잔여세대 공고입니다.</p>
+<div class="tw"><table>
+<thead><tr><th>신청일~마감일</th><th>지역</th><th>단지</th><th>주택유형</th><th>공급구분</th><th>공급세대</th><th>통장 필요</th><th>신청 가능</th><th>맞는 트랙</th><th>경쟁률</th><th>신청</th></tr></thead>
+<tbody>
+<tr><td>2026-12-28~12-28</td><td>서울</td><td>해링턴 플레이스 문래</td><td>아파트</td><td>무순위</td><td>128</td><td>불필요</td><td>가능</td><td>무순위 전국/지역</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectRemndrLttotPblancDetailView.do?houseManageNo=2026910327&amp;pblancNo=2026910327" target="_blank" rel="noopener">신청</a></td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>대표 평형 분양가</td><td>공고 확인 필요</td></tr>
+<tr><td>계약금 / 중도금 / 잔금</td><td>공고 확인 필요</td></tr>
+<tr><td>대출·이자후불제</td><td>공고 확인 필요</td></tr>
+<tr><td>입주일</td><td>2030년 03월</td></tr>
+<tr><td>전매·실거주·재당첨 제한</td><td>공고 확인 필요</td></tr>
+<tr><td>지역우선</td><td>서울 거주자 우선 요건 여부 공고 확인 필요</td></tr>
+<tr><td>가점·추첨 비율</td><td>무순위 추첨 100%</td></tr>
+<tr><td>무순위 자격</td><td>모집공고문 요건 대조 필요</td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>구분</th><th>판정</th><th>근거</th></tr></thead>
+<tbody>
+<tr><td>당첨 가능성</td><td>가능</td><td>서울 8년 거주 및 통장 미사용 추첨제 무순위 트랙</td></tr>
+<tr><td>당첨 전략</td><td></td><td>선호도 높은 중소형 타입 위주 청약 권장</td></tr>
+<tr><td>자금계획</td><td></td><td>분양가 미공개로 공고 확인 후 보유 금융자산 6억원 대조 필요</td></tr>
+<tr><td>예상수익</td><td></td><td>실거래 비교 데이터 없음</td></tr>
+<tr><td>리스크</td><td></td><td>주식 6억원 현금화 시 세금 및 가격변동 리스크, 분양가 확인 필</td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>배점</th><th>점수</th></tr></thead>
+<tbody>
+<tr><td>가격·안전마진</td><td>2</td><td>1.5</td></tr>
+<tr><td>입지·미래가치</td><td>2</td><td>1.5</td></tr>
+<tr><td>사용자 기준 당첨 가능성</td><td>2</td><td>1.5</td></tr>
+<tr><td>자금조달 용이성</td><td>2</td><td>1.5</td></tr>
+<tr><td>규제·시장 리스크</td><td>2</td><td>1.0</td></tr>
+<tr><td><strong>총점</strong></td><td><strong>10</strong></td><td><strong>7.0</strong></td></tr>
+</tbody>
+</table></div>
+<p>분양가 미공개 — 모집공고 확인 후 산정</p>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>인기 평형</td><td>공고 확인 필요</td></tr>
+<tr><td>비인기 평형</td><td>공고 확인 필요</td></tr>
+<tr><td>추천 타입</td><td>당첨 확률 제고를 위한 잔여 물량 많은 타입 선택</td></tr>
+<tr><td>예비당첨 전망</td><td>공고 확인 필요</td></tr>
+<tr><td>신청 트랙</td><td>무순위 잔여세대 트랙</td></tr>
+<tr><td>부적격 방지</td><td>무주택 유지 여부 및 주소지 요건 확인</td></tr>
+</tbody>
+</table></div></article>
+<article><h3>서울 불법행위 재공급: 동작 보라매역 프리센트</h3>
+<div class="tw"><table>
+<thead><tr><th>신청일~마감일</th><th>지역</th><th>단지</th><th>주택유형</th><th>공급구분</th><th>공급세대</th><th>통장 필요</th><th>신청 가능</th><th>맞는 트랙</th><th>경쟁률</th><th>신청</th></tr></thead>
+<tbody>
+<tr><td>2026-12-30~12-30</td><td>서울</td><td>동작 보라매역 프리센트</td><td>아파트</td><td>불법행위 재공급</td><td>2</td><td>불필요/공고확인</td><td>조건부</td><td>일반재공급</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectRemndrLttotPblancDetailView.do?houseManageNo=2026930054&amp;pblancNo=2026930054" target="_blank" rel="noopener">신청</a></td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>대표 평형 분양가</td><td>공고 확인 필요</td></tr>
+<tr><td>전매·실거주·재당첨 제한</td><td>공고 확인 필요</td></tr>
+<tr><td>무순위 자격</td><td>서울시 거주 무주택세대구성원 요건 등 공고 확인 필요</td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>구분</th><th>판정</th><th>근거</th></tr></thead>
+<tbody>
+<tr><td>당첨 가능성</td><td>낮음</td><td>공급 2세대로 소량 물량 경쟁 치열</td></tr>
+<tr><td>당첨 전략</td><td></td><td>무주택 자격 요건 재검증 후 접수</td></tr>
+<tr><td>자금계획</td><td></td><td>산정 보류 (분양가 공고 확인 필요)</td></tr>
+<tr><td>예상수익</td><td></td><td>실거래 비교 데이터 없음</td></tr>
+<tr><td>리스크</td><td></td><td>재공급 특성상 짧은 잔금 납부 기한 및 주식 현금화 세금 리스크</td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>배점</th><th>점수</th></tr></thead>
+<tbody>
+<tr><td>가격·안전마진</td><td>2</td><td>1.0</td></tr>
+<tr><td>입지·미래가치</td><td>2</td><td>1.5</td></tr>
+<tr><td>사용자 기준 당첨 가능성</td><td>2</td><td>0.5</td></tr>
+<tr><td>자금조달 용이성</td><td>2</td><td>1.0</td></tr>
+<tr><td>규제·시장 리스크</td><td>2</td><td>1.0</td></tr>
+<tr><td><strong>총점</strong></td><td><strong>10</strong></td><td><strong>5.0</strong></td></tr>
+</tbody>
+</table></div>
+<p>분양가 미공개 — 모집공고 확인 후 산정</p>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>인기 평형</td><td>공고 확인 필요</td></tr>
+<tr><td>비인기 평형</td><td>공고 확인 필요</td></tr>
+<tr><td>추천 타입</td><td>공급 세대 요건 확인 후 선택</td></tr>
+<tr><td>예비당첨 전망</td><td>공고 확인 필요</td></tr>
+<tr><td>신청 트랙</td><td>불법행위 재공급 무순위 트랙</td></tr>
+<tr><td>부적격 방지</td><td>서울 거주 요건 및 세대주/무주택 자격 요건 확인</td></tr>
+</tbody>
+</table></div></article>
+<article><h3>서울 민영 신규 청약: 디에이치 반포124 외 3건 (통장 미달 분석)</h3>
+<p>디에이치 반포124, 영등포자이 디그니티(조합원 취소분), 서대문포레스트힐 중앙하이츠, 장안 솔렌시아 아파트는 모두 청약통장 1순위 자격이 필요합니다. 사용자 프로필상 가입 1개월차이므로 현재 신청 불가합니다.</p>
+<div class="tw"><table>
+<thead><tr><th>신청일~마감일</th><th>지역</th><th>단지</th><th>주택유형</th><th>공급구분</th><th>공급세대</th><th>통장 필요</th><th>신청 가능</th><th>맞는 트랙</th><th>경쟁률</th><th>신청</th></tr></thead>
+<tbody>
+<tr><td>2027-01-04~01-07</td><td>서울</td><td>디에이치 반포124</td><td>아파트</td><td>민영 (APT)</td><td>1801</td><td>필요</td><td>불가</td><td>1순위 (현재불가)</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectAPTLttotPblancDetailView.do?houseManageNo=2026000608&amp;pblancNo=2026000608" target="_blank" rel="noopener">신청</a></td></tr>
+<tr><td>2027-01-04~01-06</td><td>서울</td><td>영등포자이 디그니티</td><td>아파트</td><td>민영 (APT)</td><td>4</td><td>필요</td><td>불가</td><td>1순위 (현재불가)</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectAPTLttotPblancDetailView.do?houseManageNo=2026000651&amp;pblancNo=2026000651" target="_blank" rel="noopener">신청</a></td></tr>
+<tr><td>2027-01-04~01-07</td><td>서울</td><td>서대문포레스트힐 중앙하이츠</td><td>아파트</td><td>민영 (APT)</td><td>77</td><td>필요</td><td>불가</td><td>1순위 (현재불가)</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectAPTLttotPblancDetailView.do?houseManageNo=2026000652&amp;pblancNo=2026000652" target="_blank" rel="noopener">신청</a></td></tr>
+<tr><td>2026-12-31~2027-01-06</td><td>서울</td><td>장안 솔렌시아 아파트</td><td>아파트</td><td>민영 (APT)</td><td>39</td><td>필요</td><td>불가</td><td>1순위 (현재불가)</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apa/selectAPTLttotPblancDetailView.do?houseManageNo=2026000613&amp;pblancNo=2026000613" target="_blank" rel="noopener">신청</a></td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>통장 요건</td><td>수도권 1순위 12개월 이상 필요</td></tr>
+<tr><td>가능 시점</td><td>2027-11 (가입 12개월 충족 시)</td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>구분</th><th>판정</th><th>근거</th></tr></thead>
+<tbody>
+<tr><td>당첨 가능성</td><td>불가</td><td>통장 가입 1개월차로 순위 요건 미달 (가능 시점: 2027-11)</td></tr>
+<tr><td>당첨 전략</td><td>산정 보류 (신청 자격 미달)</td><td>1순위 자격 충족 시까지 통장 유지 및 납입 관리 필요</td></tr>
+<tr><td>자금계획</td><td>산정 보류 (신청 자격 미달)</td><td>자격 미달로 신규 신청 불가</td></tr>
+<tr><td>예상수익</td><td>산정 보류 (신청 자격 미달)</td><td>자격 미달로 산정 보류</td></tr>
+<tr><td>리스크</td><td>산정 보류 (신청 자격 미달)</td><td>청약 신청 시 부적격 판정 리스크 100%</td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>배점</th><th>점수</th></tr></thead>
+<tbody>
+<tr><td>가격·안전마진</td><td>2</td><td>1.0</td></tr>
+<tr><td>입지·미래가치</td><td>2</td><td>1.5</td></tr>
+<tr><td>사용자 기준 당첨 가능성</td><td>2</td><td>0.0</td></tr>
+<tr><td>자금조달 용이성</td><td>2</td><td>1.0</td></tr>
+<tr><td>규제·시장 리스크</td><td>2</td><td>0.5</td></tr>
+<tr><td><strong>총점</strong></td><td><strong>10</strong></td><td><strong>4.0</strong></td></tr>
+</tbody>
+</table></div></article>
+<article><h3>서울 오피스텔 공급: 선유 노블레르</h3>
+<p>오피스텔 주택유형으로, 청약통장 및 주택수 산정 규칙이 아파트와 다릅니다.</p>
+<div class="tw"><table>
+<thead><tr><th>신청일~마감일</th><th>지역</th><th>단지</th><th>주택유형</th><th>공급구분</th><th>공급세대</th><th>통장 필요</th><th>신청 가능</th><th>맞는 트랙</th><th>경쟁률</th><th>신청</th></tr></thead>
+<tbody>
+<tr><td>2026-12-29~2027-01-05</td><td>서울</td><td>선유 노블레르</td><td>오피스텔</td><td>오피스텔</td><td>6</td><td>불필요</td><td>가능</td><td>오피스텔 일반</td><td>공고 확인 필요</td><td><a href="https://www.applyhome.co.kr/ap/apo/selectUrbtyOfctlPblancDetailView.do?houseManageNo=2026950104&amp;pblancNo=2026950104" target="_blank" rel="noopener">신청</a></td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>대표 평형 분양가</td><td>공고 확인 필요</td></tr>
+<tr><td>대출·이자후불제</td><td>공고 확인 필요</td></tr>
+<tr><td>입주일</td><td>2027년 01월</td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>구분</th><th>판정</th><th>근거</th></tr></thead>
+<tbody>
+<tr><td>당첨 가능성</td><td>가능</td><td>통장 미사용, 청약 자격 제한 적음</td></tr>
+<tr><td>당첨 전략</td><td></td><td>오피스텔 환금성 및 임대수익률 사전 검토 필요</td></tr>
+<tr><td>자금계획</td><td></td><td>입주일(2027.01)이 매우 임박하여 대출 제외 현금 즉시 투입 필요</td></tr>
+<tr><td>예상수익</td><td></td><td>실거래 비교 데이터 없음</td></tr>
+<tr><td>리스크</td><td></td><td>오피스텔 특성상 아파트 대비 시세상승 제한 및 입주임박 자금 압박</td></tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead><tr><th>항목</th><th>배점</th><th>점수</th></tr></thead>
+<tbody>
+<tr><td>가격·안전마진</td><td>2</td><td>1.0</td></tr>
+<tr><td>입지·미래가치</td><td>2</td><td>1.0</td></tr>
+<tr><td>사용자 기준 당첨 가능성</td><td>2</td><td>1.5</td></tr>
+<tr><td>자금조달 용이성</td><td>2</td><td>0.5</td></tr>
+<tr><td>규제·시장 리스크</td><td>2</td><td>0.5</td></tr>
+<tr><td><strong>총점</strong></td><td><strong>10</strong></td><td><strong>4.5</strong></td></tr>
+</tbody>
+</table></div></article>
+<article><h3>전국 주요 청약 단지 경쟁률 인기순위</h3>
+<div class="tw"><table>
+<thead><tr><th>순위</th><th>단지</th><th>지역</th><th>타입</th><th>공급</th><th>접수</th><th>경쟁률</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>철산자이 더 헤리티지</td><td>경기</td><td>059.9626</td><td>3</td><td>무순위/잔여</td><td>14094.33:1</td></tr>
+<tr><td>2</td><td>철산자이 더 헤리티지</td><td>경기</td><td>059.9353</td><td>1</td><td>무순위/잔여</td><td>12343.00:1</td></tr>
+<tr><td>3</td><td>캐슬앤파밀리에 디아트(M1블록)</td><td>세종</td><td>096.7880</td><td>1</td><td>무순위/잔여</td><td>11292.00:1</td></tr>
+<tr><td>4</td><td>캐슬앤파밀리에 디아트(L2블록)</td><td>세종</td><td>059.2240</td><td>1</td><td>무순위/잔여</td><td>5667.00:1</td></tr>
+<tr><td>5</td><td>인천 검단신도시 AB20-2블록 중흥S-클래스</td><td>인천</td><td>084.8058B</td><td>1</td><td>무순위/잔여</td><td>2870.00:1</td></tr>
+</tbody>
+</table></div></article></section>
+<section><h2>내일로 넘기는 질문</h2>
+<p>가장 유리한 트랙은 12월 28일 접수하는 통장 미사용 서울 무순위인 '해링턴 플레이스 문래'이며, 28일 청약홈 접속 후 바로 신청할 수 있도록 준비하세요.</p>
+<p>본 분석은 정보 제공이며 수익이나 대출 승인을 보장하지 않습니다.</p></section>
+
+</main>
+<footer>생성 2026-12-26T06:55:37.625Z · 자동 생성된 요약이며 투자 권유가 아닙니다.</footer>
+</body>
+</html>
